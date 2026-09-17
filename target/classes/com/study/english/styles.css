@@ -1,0 +1,110 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-background-color: #f8fafc;
+}
+
+/* Top bar */
+.title-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f1f5f9;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #3b82f6;
+    -fx-text-fill: white;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 5 12 5 12;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #2563eb;
+}
+.button:disabled {
+    -fx-background-color: #94a3b8;
+    -fx-opacity: 0.7;
+}
+
+.outline-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #64748b;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+.outline-button:hover {
+    -fx-background-color: #f1f5f9;
+}
+
+/* Text inputs */
+.text-field, .password-field {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 5 8 5 8;
+}
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #3b82f6;
+}
+
+.dark-field {
+    -fx-background-color: #334155;
+    -fx-text-fill: #f1f5f9;
+    -fx-border-color: #475569;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+/* TextAreas */
+.text-area {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 5;
+}
+.text-area .content {
+    -fx-background-color: white;
+    -fx-background-radius: 5;
+}
+
+.chat-area {
+    -fx-font-size: 13px;
+}
+.chat-area .content {
+    -fx-background-color: #f8fafc;
+}
+
+/* Labels */
+.hint-label {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 11px;
+    -fx-font-style: italic;
+}
+
+/* API status */
+.api-connected {
+    -fx-text-fill: #16a34a;
+    -fx-font-weight: bold;
+}
+.api-disconnected {
+    -fx-text-fill: #dc2626;
+}
+
+/* Tabs */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #f1f5f9;
+}
+.tab-pane .tab {
+    -fx-background-color: #e2e8f0;
+    -fx-padding: 5 16 5 16;
+}
+.tab-pane .tab:selected {
+    -fx-background-color: #3b82f6;
+}
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
