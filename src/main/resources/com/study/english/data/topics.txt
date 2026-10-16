@@ -1,0 +1,174 @@
+# Bộ từ vựng theo chủ đề.
+# Dòng chủ đề:  @topic|id|Tên tiếng Việt|English name
+# Dòng từ:      từ|phiên âm|loại từ|nghĩa tiếng Việt|câu ví dụ|dịch câu ví dụ
+# Muốn thêm từ/chủ đề chỉ cần thêm dòng theo đúng định dạng trên.
+
+@topic|greetings|Chào hỏi & Giới thiệu|Greetings & Introductions
+hello|/həˈloʊ/|interj|xin chào|Hello, my name is Lan.|Xin chào, tên tôi là Lan.
+goodbye|/ɡʊdˈbaɪ/|interj|tạm biệt|Goodbye, see you tomorrow.|Tạm biệt, hẹn gặp lại ngày mai.
+name|/neɪm/|n|tên|What is your name?|Tên bạn là gì?
+introduce|/ˌɪntrəˈduːs/|v|giới thiệu|Let me introduce my friend Nam.|Để tôi giới thiệu bạn tôi, Nam.
+meet|/miːt/|v|gặp, làm quen|Nice to meet you.|Rất vui được gặp bạn.
+friend|/frend/|n|bạn bè|She is my best friend.|Cô ấy là bạn thân nhất của tôi.
+welcome|/ˈwelkəm/|v|chào mừng|Welcome to our home.|Chào mừng đến nhà chúng tôi.
+please|/pliːz/|adv|làm ơn, xin mời|Please sit down.|Mời bạn ngồi.
+thank|/θæŋk/|v|cảm ơn|Thank you for your help.|Cảm ơn bạn đã giúp đỡ.
+sorry|/ˈsɑːri/|adj|xin lỗi|Sorry, I am late.|Xin lỗi, tôi đến muộn.
+excuse|/ɪkˈskjuːz/|v|xin lỗi (khi muốn hỏi, làm phiền)|Excuse me, where is the bus stop?|Xin lỗi, trạm xe buýt ở đâu vậy?
+morning|/ˈmɔːrnɪŋ/|n|buổi sáng|Good morning, everyone.|Chào buổi sáng mọi người.
+evening|/ˈiːvnɪŋ/|n|buổi tối|Good evening, sir.|Chào buổi tối, thưa ông.
+fine|/faɪn/|adj|khỏe, ổn|I am fine, thank you.|Tôi khỏe, cảm ơn bạn.
+from|/frʌm/|prep|đến từ|I am from Vietnam.|Tôi đến từ Việt Nam.
+
+@topic|family|Gia đình|Family
+family|/ˈfæməli/|n|gia đình|I love my family.|Tôi yêu gia đình tôi.
+parents|/ˈperənts/|n|bố mẹ|My parents live in Hanoi.|Bố mẹ tôi sống ở Hà Nội.
+mother|/ˈmʌðər/|n|mẹ|My mother is a teacher.|Mẹ tôi là giáo viên.
+father|/ˈfɑːðər/|n|bố|My father works in a bank.|Bố tôi làm việc ở ngân hàng.
+brother|/ˈbrʌðər/|n|anh trai, em trai|I have one older brother.|Tôi có một anh trai.
+sister|/ˈsɪstər/|n|chị gái, em gái|My sister is ten years old.|Em gái tôi mười tuổi.
+grandparents|/ˈɡrænperənts/|n|ông bà|I visit my grandparents every weekend.|Tôi thăm ông bà mỗi cuối tuần.
+husband|/ˈhʌzbənd/|n|chồng|Her husband is a doctor.|Chồng cô ấy là bác sĩ.
+wife|/waɪf/|n|vợ|His wife cooks very well.|Vợ anh ấy nấu ăn rất ngon.
+son|/sʌn/|n|con trai|Their son goes to primary school.|Con trai họ học tiểu học.
+daughter|/ˈdɔːtər/|n|con gái|My daughter likes drawing.|Con gái tôi thích vẽ.
+uncle|/ˈʌŋkəl/|n|chú, bác, cậu|My uncle has a small farm.|Chú tôi có một trang trại nhỏ.
+aunt|/ænt/|n|cô, dì, bác gái|My aunt lives near the sea.|Dì tôi sống gần biển.
+cousin|/ˈkʌzən/|n|anh chị em họ|My cousin is the same age as me.|Anh họ tôi bằng tuổi tôi.
+relatives|/ˈrelətɪvz/|n|họ hàng|We visit our relatives at Tet.|Chúng tôi đi thăm họ hàng vào dịp Tết.
+
+@topic|food|Ăn uống|Food & Drinks
+breakfast|/ˈbrekfəst/|n|bữa sáng|I usually have bread for breakfast.|Tôi thường ăn bánh mì vào bữa sáng.
+lunch|/lʌntʃ/|n|bữa trưa|Let's have lunch together.|Cùng ăn trưa nhé.
+dinner|/ˈdɪnər/|n|bữa tối|Dinner is ready.|Bữa tối đã sẵn sàng.
+rice|/raɪs/|n|cơm, gạo|We eat rice every day.|Chúng tôi ăn cơm mỗi ngày.
+noodles|/ˈnuːdəlz/|n|mì, phở, bún|I would like a bowl of beef noodles.|Tôi muốn một tô phở bò.
+chicken|/ˈtʃɪkɪn/|n|thịt gà|The chicken is very tasty.|Món gà rất ngon.
+vegetables|/ˈvedʒtəbəlz/|n|rau củ|You should eat more vegetables.|Bạn nên ăn nhiều rau hơn.
+fruit|/fruːt/|n|trái cây|Mango is my favorite fruit.|Xoài là trái cây yêu thích của tôi.
+water|/ˈwɔːtər/|n|nước|Can I have a glass of water?|Cho tôi một cốc nước được không?
+coffee|/ˈkɔːfi/|n|cà phê|I drink coffee every morning.|Tôi uống cà phê mỗi sáng.
+delicious|/dɪˈlɪʃəs/|adj|ngon|This soup is delicious.|Món súp này ngon quá.
+spicy|/ˈspaɪsi/|adj|cay|Is this dish spicy?|Món này có cay không?
+hungry|/ˈhʌŋɡri/|adj|đói|I am very hungry.|Tôi rất đói.
+menu|/ˈmenjuː/|n|thực đơn|Could I see the menu, please?|Cho tôi xem thực đơn được không?
+bill|/bɪl/|n|hóa đơn|Can we have the bill, please?|Cho chúng tôi xin hóa đơn.
+
+@topic|shopping|Mua sắm|Shopping
+shop|/ʃɑːp/|n, v|cửa hàng; mua sắm|I like to shop on weekends.|Tôi thích đi mua sắm vào cuối tuần.
+price|/praɪs/|n|giá|What is the price of this shirt?|Cái áo này giá bao nhiêu?
+cheap|/tʃiːp/|adj|rẻ|This bag is very cheap.|Cái túi này rất rẻ.
+expensive|/ɪkˈspensɪv/|adj|đắt|That phone is too expensive.|Cái điện thoại đó đắt quá.
+discount|/ˈdɪskaʊnt/|n|sự giảm giá|Is there a discount today?|Hôm nay có giảm giá không?
+size|/saɪz/|n|kích cỡ|Do you have this in a smaller size?|Bạn có cỡ nhỏ hơn không?
+try on|/traɪ ɑːn/|phr v|mặc thử|Can I try on these shoes?|Tôi đi thử đôi giày này được không?
+cash|/kæʃ/|n|tiền mặt|I will pay in cash.|Tôi sẽ trả bằng tiền mặt.
+card|/kɑːrd/|n|thẻ|Can I pay by card?|Tôi trả bằng thẻ được không?
+receipt|/rɪˈsiːt/|n|biên lai|Here is your receipt.|Đây là biên lai của bạn.
+customer|/ˈkʌstəmər/|n|khách hàng|The customer is always right.|Khách hàng luôn đúng.
+market|/ˈmɑːrkɪt/|n|chợ|My mother goes to the market every morning.|Mẹ tôi đi chợ mỗi sáng.
+change|/tʃeɪndʒ/|n|tiền thối lại|Here is your change.|Đây là tiền thối của bạn.
+buy|/baɪ/|v|mua|I want to buy a new jacket.|Tôi muốn mua một chiếc áo khoác mới.
+sell|/sel/|v|bán|They sell fresh fruit here.|Ở đây họ bán trái cây tươi.
+
+@topic|travel|Du lịch|Travel
+airport|/ˈerpɔːrt/|n|sân bay|We arrived at the airport early.|Chúng tôi đến sân bay sớm.
+passport|/ˈpæspɔːrt/|n|hộ chiếu|Please show me your passport.|Vui lòng cho tôi xem hộ chiếu.
+ticket|/ˈtɪkɪt/|n|vé|I bought a train ticket online.|Tôi đã mua vé tàu trên mạng.
+flight|/flaɪt/|n|chuyến bay|Our flight is delayed.|Chuyến bay của chúng tôi bị hoãn.
+luggage|/ˈlʌɡɪdʒ/|n|hành lý|How much luggage do you have?|Bạn có bao nhiêu hành lý?
+hotel|/hoʊˈtel/|n|khách sạn|The hotel is near the beach.|Khách sạn ở gần bãi biển.
+reservation|/ˌrezərˈveɪʃən/|n|sự đặt chỗ|I have a reservation for two nights.|Tôi đã đặt phòng hai đêm.
+map|/mæp/|n|bản đồ|Can you show me on the map?|Bạn chỉ cho tôi trên bản đồ được không?
+tourist|/ˈtʊrɪst/|n|khách du lịch|Many tourists visit Hoi An.|Nhiều du khách đến thăm Hội An.
+beach|/biːtʃ/|n|bãi biển|Let's go to the beach.|Chúng ta đi biển đi.
+trip|/trɪp/|n|chuyến đi|Have a nice trip!|Chúc chuyến đi vui vẻ!
+souvenir|/ˌsuːvəˈnɪr/|n|quà lưu niệm|I bought some souvenirs for my friends.|Tôi đã mua vài món quà lưu niệm cho bạn bè.
+directions|/dəˈrekʃənz/|n|sự chỉ đường|Can you give me directions to the museum?|Bạn chỉ đường tới bảo tàng giúp tôi được không?
+abroad|/əˈbrɔːd/|adv|ở nước ngoài|She wants to study abroad.|Cô ấy muốn đi du học.
+visa|/ˈviːzə/|n|thị thực|Do I need a visa?|Tôi có cần thị thực không?
+
+@topic|work|Công việc & Văn phòng|Work & Office
+job|/dʒɑːb/|n|công việc|I like my new job.|Tôi thích công việc mới của mình.
+office|/ˈɔːfɪs/|n|văn phòng|Our office is on the fifth floor.|Văn phòng chúng tôi ở tầng năm.
+meeting|/ˈmiːtɪŋ/|n|cuộc họp|The meeting starts at nine.|Cuộc họp bắt đầu lúc chín giờ.
+colleague|/ˈkɑːliːɡ/|n|đồng nghiệp|My colleagues are very friendly.|Đồng nghiệp của tôi rất thân thiện.
+manager|/ˈmænɪdʒər/|n|quản lý|I need to talk to my manager.|Tôi cần nói chuyện với quản lý.
+salary|/ˈsæləri/|n|lương|The salary is good.|Mức lương khá tốt.
+deadline|/ˈdedlaɪn/|n|hạn chót|The deadline is next Friday.|Hạn chót là thứ Sáu tuần sau.
+report|/rɪˈpɔːrt/|n|báo cáo|Please send me the report.|Vui lòng gửi tôi bản báo cáo.
+email|/ˈiːmeɪl/|n|thư điện tử|I will send you an email.|Tôi sẽ gửi email cho bạn.
+interview|/ˈɪntərvjuː/|n|cuộc phỏng vấn|I have a job interview tomorrow.|Ngày mai tôi có buổi phỏng vấn xin việc.
+experience|/ɪkˈspɪriəns/|n|kinh nghiệm|She has five years of experience.|Cô ấy có năm năm kinh nghiệm.
+schedule|/ˈskedʒuːl/|n|lịch trình|My schedule is very busy this week.|Lịch tuần này của tôi rất bận.
+project|/ˈprɑːdʒekt/|n|dự án|We are working on a new project.|Chúng tôi đang làm một dự án mới.
+skill|/skɪl/|n|kỹ năng|Communication is an important skill.|Giao tiếp là một kỹ năng quan trọng.
+company|/ˈkʌmpəni/|n|công ty|He works for a big company.|Anh ấy làm cho một công ty lớn.
+
+@topic|health|Sức khỏe|Health
+health|/helθ/|n|sức khỏe|Health is more important than money.|Sức khỏe quan trọng hơn tiền bạc.
+doctor|/ˈdɑːktər/|n|bác sĩ|You should see a doctor.|Bạn nên đi khám bác sĩ.
+hospital|/ˈhɑːspɪtəl/|n|bệnh viện|The hospital is open all night.|Bệnh viện mở cửa cả đêm.
+medicine|/ˈmedɪsən/|n|thuốc|Take this medicine twice a day.|Uống thuốc này hai lần một ngày.
+headache|/ˈhedeɪk/|n|chứng đau đầu|I have a terrible headache.|Tôi bị đau đầu kinh khủng.
+fever|/ˈfiːvər/|n|cơn sốt|My son has a fever.|Con trai tôi bị sốt.
+cough|/kɔːf/|n, v|ho|I have had a cough for three days.|Tôi bị ho ba ngày rồi.
+tired|/ˈtaɪərd/|adj|mệt|I feel tired today.|Hôm nay tôi thấy mệt.
+pain|/peɪn/|n|cơn đau|Where is the pain?|Bạn đau ở đâu?
+exercise|/ˈeksərsaɪz/|v, n|tập thể dục|I exercise every morning.|Tôi tập thể dục mỗi sáng.
+healthy|/ˈhelθi/|adj|khỏe mạnh, lành mạnh|Try to eat healthy food.|Hãy cố gắng ăn đồ ăn lành mạnh.
+sleep|/sliːp/|v, n|ngủ; giấc ngủ|You need more sleep.|Bạn cần ngủ nhiều hơn.
+appointment|/əˈpɔɪntmənt/|n|cuộc hẹn|I have an appointment with the doctor at three.|Tôi có hẹn khám bác sĩ lúc ba giờ.
+pharmacy|/ˈfɑːrməsi/|n|hiệu thuốc|Is there a pharmacy near here?|Gần đây có hiệu thuốc không?
+rest|/rest/|n, v|nghỉ ngơi|You should rest at home.|Bạn nên nghỉ ngơi ở nhà.
+
+@topic|weather|Thời tiết|Weather
+weather|/ˈweðər/|n|thời tiết|What is the weather like today?|Hôm nay thời tiết thế nào?
+sunny|/ˈsʌni/|adj|nắng|It is sunny and warm.|Trời nắng và ấm.
+rainy|/ˈreɪni/|adj|có mưa|It is often rainy in Saigon in July.|Sài Gòn thường mưa vào tháng Bảy.
+cloudy|/ˈklaʊdi/|adj|nhiều mây|The sky is cloudy.|Bầu trời nhiều mây.
+windy|/ˈwɪndi/|adj|có gió|It is windy at the beach.|Ở bãi biển gió nhiều.
+hot|/hɑːt/|adj|nóng|It is too hot today.|Hôm nay nóng quá.
+cold|/koʊld/|adj|lạnh|It is cold in winter.|Mùa đông trời lạnh.
+warm|/wɔːrm/|adj|ấm áp|Spring is warm and nice.|Mùa xuân ấm áp và dễ chịu.
+cool|/kuːl/|adj|mát mẻ|The evening is cool.|Buổi tối mát mẻ.
+storm|/stɔːrm/|n|cơn bão|A big storm is coming.|Một cơn bão lớn đang đến.
+temperature|/ˈtemprətʃər/|n|nhiệt độ|The temperature is thirty degrees.|Nhiệt độ là ba mươi độ.
+umbrella|/ʌmˈbrelə/|n|cái ô, cái dù|Take an umbrella with you.|Hãy mang theo ô.
+season|/ˈsiːzən/|n|mùa|Which season do you like best?|Bạn thích mùa nào nhất?
+forecast|/ˈfɔːrkæst/|n|dự báo|The forecast says it will rain.|Dự báo nói trời sẽ mưa.
+humid|/ˈhjuːmɪd/|adj|ẩm ướt|Hanoi is very humid in summer.|Hà Nội mùa hè rất ẩm.
+
+@topic|hobbies|Sở thích|Hobbies
+hobby|/ˈhɑːbi/|n|sở thích|What is your hobby?|Sở thích của bạn là gì?
+reading|/ˈriːdɪŋ/|n|việc đọc sách|I enjoy reading before bed.|Tôi thích đọc sách trước khi ngủ.
+music|/ˈmjuːzɪk/|n|âm nhạc|She listens to music every day.|Cô ấy nghe nhạc mỗi ngày.
+movie|/ˈmuːvi/|n|bộ phim|Let's watch a movie tonight.|Tối nay xem phim nhé.
+football|/ˈfʊtbɔːl/|n|bóng đá|My brother plays football on Sundays.|Anh tôi chơi bóng đá vào Chủ nhật.
+swimming|/ˈswɪmɪŋ/|n|bơi lội|Swimming is good for your health.|Bơi lội tốt cho sức khỏe.
+cooking|/ˈkʊkɪŋ/|n|nấu ăn|My hobby is cooking.|Sở thích của tôi là nấu ăn.
+travel|/ˈtrævəl/|v|đi du lịch|I love to travel with my friends.|Tôi thích đi du lịch với bạn bè.
+photography|/fəˈtɑːɡrəfi/|n|nhiếp ảnh|He is interested in photography.|Anh ấy quan tâm đến nhiếp ảnh.
+painting|/ˈpeɪntɪŋ/|n|vẽ tranh|Painting helps me relax.|Vẽ tranh giúp tôi thư giãn.
+guitar|/ɡɪˈtɑːr/|n|đàn ghi-ta|I am learning to play the guitar.|Tôi đang học chơi ghi-ta.
+game|/ɡeɪm/|n|trò chơi|We played a game together.|Chúng tôi đã chơi một trò chơi cùng nhau.
+dance|/dæns/|v|nhảy, khiêu vũ|Do you like to dance?|Bạn có thích nhảy không?
+free time|/friː taɪm/|n|thời gian rảnh|What do you do in your free time?|Bạn làm gì lúc rảnh?
+enjoy|/ɪnˈdʒɔɪ/|v|thích, tận hưởng|I enjoy playing badminton.|Tôi thích chơi cầu lông.
+
+@topic|transport|Giao thông & Hỏi đường|Transport & Directions
+bus|/bʌs/|n|xe buýt|I go to work by bus.|Tôi đi làm bằng xe buýt.
+taxi|/ˈtæksi/|n|xe taxi|Let's take a taxi.|Mình đi taxi đi.
+motorbike|/ˈmoʊtərbaɪk/|n|xe máy|Many people in Vietnam ride a motorbike.|Nhiều người Việt Nam đi xe máy.
+bicycle|/ˈbaɪsɪkəl/|n|xe đạp|I ride my bicycle to school.|Tôi đạp xe đến trường.
+train|/treɪn/|n|tàu hỏa|The train leaves at seven.|Tàu khởi hành lúc bảy giờ.
+station|/ˈsteɪʃən/|n|nhà ga, trạm|Where is the train station?|Ga tàu ở đâu?
+traffic|/ˈtræfɪk/|n|giao thông|The traffic is heavy in the morning.|Buổi sáng giao thông đông đúc.
+traffic jam|/ˈtræfɪk dʒæm/|n|kẹt xe|I was late because of a traffic jam.|Tôi đến muộn vì kẹt xe.
+street|/striːt/|n|đường phố|This street is very busy.|Con phố này rất đông.
+turn left|/tɜːrn left/|phr|rẽ trái|Turn left at the traffic lights.|Rẽ trái ở chỗ đèn giao thông.
+turn right|/tɜːrn raɪt/|phr|rẽ phải|Turn right at the corner.|Rẽ phải ở góc đường.
+straight|/streɪt/|adv|thẳng|Go straight for two blocks.|Đi thẳng qua hai dãy nhà.
+far|/fɑːr/|adj|xa|Is it far from here?|Chỗ đó có xa đây không?
+near|/nɪr/|prep|gần|The bank is near the park.|Ngân hàng ở gần công viên.
+helmet|/ˈhelmɪt/|n|mũ bảo hiểm|Always wear a helmet.|Luôn đội mũ bảo hiểm.

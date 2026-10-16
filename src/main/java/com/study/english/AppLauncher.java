@@ -40,5 +40,7 @@ public class AppLauncher {
         } catch (InterruptedException ignored) {}
 
         ClientApp.main(args);
+        // The embedded HTTP server keeps non-daemon threads alive; quit once the window closes.
+        System.exit(0);
     }
 }

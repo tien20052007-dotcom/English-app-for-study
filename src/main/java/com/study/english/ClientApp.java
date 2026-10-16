@@ -13,13 +13,19 @@ public class ClientApp extends Application {
         Parent root = loader.load();
         Scene scene = new Scene(root);
         scene.getStylesheets().add(getClass().getResource("/com/study/english/styles.css").toExternalForm());
-        stage.setTitle("English Study Client");
+        stage.setTitle("English Study");
         stage.setScene(scene);
-        stage.setMinWidth(800);
-        stage.setMinHeight(600);
-        stage.setWidth(920);
-        stage.setHeight(680);
+        stage.setMinWidth(980);
+        stage.setMinHeight(680);
+        stage.setWidth(1180);
+        stage.setHeight(800);
         stage.show();
+    }
+
+    @Override
+    public void stop() {
+        TextToSpeechHelper.stop();
+        AppServices.RECORDER.cancel();
     }
 
     public static void main(String[] args) {

@@ -1,0 +1,124 @@
+# Hội thoại giao tiếp theo tình huống.
+# Dòng mở đầu: @dialogue|id|Tên tiếng Việt|English title|Tên vai A|Tên vai B
+# Dòng thoại:  A hoặc B|câu tiếng Anh|bản dịch tiếng Việt
+# Viết số bằng chữ (ten, five...) để máy chấm phát âm nhận đúng.
+
+@dialogue|intro|Làm quen bạn mới|Meeting someone new|Minh|Anna
+A|Hi, I'm Minh. Nice to meet you.|Chào, mình là Minh. Rất vui được gặp bạn.
+B|Nice to meet you too. I'm Anna.|Mình cũng rất vui được gặp bạn. Mình là Anna.
+A|Where are you from, Anna?|Anna, bạn đến từ đâu?
+B|I'm from Australia. How about you?|Mình đến từ Úc. Còn bạn?
+A|I'm from Da Nang, Vietnam. What do you do?|Mình đến từ Đà Nẵng, Việt Nam. Bạn làm nghề gì?
+B|I'm an English teacher. And you?|Mình là giáo viên tiếng Anh. Còn bạn?
+A|I'm a software developer.|Mình là lập trình viên.
+B|That sounds interesting. How long have you done that?|Nghe thú vị đấy. Bạn làm nghề đó bao lâu rồi?
+A|About three years. Do you like living here?|Khoảng ba năm. Bạn có thích sống ở đây không?
+B|Yes, I love it. The food is amazing!|Có, mình rất thích. Đồ ăn tuyệt lắm!
+
+@dialogue|restaurant|Gọi món ở nhà hàng|Ordering at a restaurant|Phục vụ|Khách
+A|Good evening. How many people?|Chào buổi tối. Quý khách đi mấy người ạ?
+B|A table for two, please.|Cho tôi một bàn hai người.
+A|This way, please. Here is the menu.|Mời đi lối này. Đây là thực đơn ạ.
+B|Thank you. What do you recommend?|Cảm ơn. Bạn gợi ý món gì?
+A|Our grilled fish is very popular.|Món cá nướng của chúng tôi rất được ưa chuộng.
+B|Great. I'll have the grilled fish and a salad.|Tuyệt. Cho tôi cá nướng và một phần salad.
+A|Would you like something to drink?|Quý khách có muốn uống gì không ạ?
+B|Just a glass of orange juice, please.|Cho tôi một ly nước cam thôi.
+A|Anything else?|Quý khách cần gì thêm không ạ?
+B|No, that's all. Thank you.|Không, vậy thôi. Cảm ơn.
+
+@dialogue|directions|Hỏi đường|Asking for directions|Du khách|Người dân
+A|Excuse me. Could you help me?|Xin lỗi. Bạn giúp tôi được không?
+B|Sure. What can I do for you?|Được chứ. Tôi giúp gì được cho bạn?
+A|How do I get to the train station?|Làm sao để tôi đến ga tàu?
+B|Go straight ahead and turn left at the second street.|Đi thẳng rồi rẽ trái ở con đường thứ hai.
+A|Is it far from here?|Có xa đây không?
+B|No, it's about ten minutes on foot.|Không, đi bộ khoảng mười phút.
+A|Can I take a bus there?|Tôi có thể đi xe buýt đến đó không?
+B|Yes, bus number five stops right in front of the station.|Có, xe buýt số năm dừng ngay trước ga.
+A|Thank you so much.|Cảm ơn bạn rất nhiều.
+B|You're welcome. Have a nice day!|Không có gì. Chúc bạn một ngày tốt lành!
+
+@dialogue|shopping|Mua quần áo|Buying clothes|Người bán|Khách
+A|Hello. Can I help you?|Xin chào. Tôi có thể giúp gì cho bạn?
+B|Yes, I'm looking for a jacket.|Vâng, tôi đang tìm một chiếc áo khoác.
+A|What size do you wear?|Bạn mặc cỡ nào?
+B|Medium, I think.|Tôi nghĩ là cỡ vừa.
+A|How about this blue one?|Chiếc màu xanh này thì sao?
+B|It looks nice. Can I try it on?|Trông đẹp đấy. Tôi mặc thử được không?
+A|Of course. The fitting room is over there.|Tất nhiên. Phòng thử đồ ở đằng kia.
+B|It fits well. How much is it?|Vừa lắm. Cái này bao nhiêu tiền?
+A|It's fifty dollars, but today we have a twenty percent discount.|Năm mươi đô, nhưng hôm nay chúng tôi giảm giá hai mươi phần trăm.
+B|Great, I'll take it. Can I pay by card?|Tuyệt, tôi lấy cái này. Tôi trả bằng thẻ được không?
+
+@dialogue|hotel|Nhận phòng khách sạn|Hotel check-in|Lễ tân|Khách
+A|Good afternoon. Welcome to Sunrise Hotel.|Chào buổi chiều. Chào mừng quý khách đến khách sạn Sunrise.
+B|Hi, I have a reservation under the name Tran.|Chào, tôi đã đặt phòng với tên Trần.
+A|Let me check. Yes, a double room for three nights.|Để tôi kiểm tra. Vâng, phòng đôi ba đêm.
+B|That's right.|Đúng vậy.
+A|May I see your passport, please?|Cho tôi xem hộ chiếu của quý khách được không?
+B|Here you are. What time is breakfast?|Đây ạ. Bữa sáng lúc mấy giờ?
+A|Breakfast is from six to ten in the restaurant on the first floor.|Bữa sáng từ sáu đến mười giờ ở nhà hàng tầng một.
+B|Is there free wifi in the room?|Trong phòng có wifi miễn phí không?
+A|Yes. The password is on your key card. Your room is on the fifth floor.|Có ạ. Mật khẩu ở trên thẻ phòng. Phòng của quý khách ở tầng năm.
+B|Thank you very much.|Cảm ơn bạn rất nhiều.
+
+@dialogue|doctor|Đi khám bệnh|At the doctor's|Bác sĩ|Bệnh nhân
+A|Hello. What seems to be the problem?|Xin chào. Bạn thấy không khỏe ở đâu?
+B|I have a sore throat and a headache.|Tôi bị đau họng và đau đầu.
+A|How long have you felt like this?|Bạn bị như vậy bao lâu rồi?
+B|Since yesterday morning.|Từ sáng hôm qua.
+A|Do you have a fever?|Bạn có bị sốt không?
+B|Yes, a little.|Có, hơi sốt.
+A|Let me check. Open your mouth, please.|Để tôi khám. Bạn há miệng ra nào.
+B|Is it serious?|Có nghiêm trọng không ạ?
+A|Don't worry. It's just a cold. Take this medicine and get some rest.|Đừng lo. Chỉ là cảm lạnh thôi. Uống thuốc này và nghỉ ngơi nhé.
+B|Thank you, doctor.|Cảm ơn bác sĩ.
+
+@dialogue|interview|Phỏng vấn xin việc|Job interview|Nhà tuyển dụng|Ứng viên
+A|Good morning. Please have a seat.|Chào buổi sáng. Mời bạn ngồi.
+B|Good morning. Thank you for inviting me.|Chào buổi sáng. Cảm ơn đã mời tôi đến.
+A|Can you tell me a little about yourself?|Bạn có thể giới thiệu một chút về bản thân không?
+B|I studied business, and I have two years of experience in marketing.|Tôi học ngành kinh doanh và có hai năm kinh nghiệm marketing.
+A|Why do you want to work for our company?|Tại sao bạn muốn làm việc cho công ty chúng tôi?
+B|Your company is growing fast, and I want to grow with it.|Công ty đang phát triển nhanh, và tôi muốn phát triển cùng công ty.
+A|What are your strengths?|Điểm mạnh của bạn là gì?
+B|I work hard, and I communicate well with people.|Tôi làm việc chăm chỉ và giao tiếp tốt với mọi người.
+A|Do you have any questions for us?|Bạn có câu hỏi nào cho chúng tôi không?
+B|Yes. What does a typical day look like in this job?|Có ạ. Một ngày làm việc điển hình ở vị trí này như thế nào?
+
+@dialogue|phone|Gọi điện đặt lịch hẹn|Making an appointment by phone|Lễ tân|Người gọi
+A|Hello, Smile Dental Clinic. How can I help you?|Alo, phòng khám nha khoa Smile xin nghe. Tôi giúp gì được ạ?
+B|Hi, I'd like to make an appointment, please.|Chào, tôi muốn đặt lịch hẹn.
+A|Sure. What day works for you?|Vâng. Ngày nào thuận tiện cho bạn?
+B|Is Thursday afternoon possible?|Chiều thứ Năm được không?
+A|We have a free slot at three o'clock.|Chúng tôi còn trống lúc ba giờ.
+B|Three o'clock is perfect.|Ba giờ là hoàn hảo.
+A|Can I have your name and phone number?|Cho tôi xin tên và số điện thoại của bạn?
+B|My name is Linh, and my number is zero nine one two three four five six seven eight.|Tên tôi là Linh, số của tôi là 0912 345 678.
+A|Thank you, Linh. See you on Thursday.|Cảm ơn Linh. Hẹn gặp bạn vào thứ Năm.
+B|Thanks. Goodbye.|Cảm ơn. Tạm biệt.
+
+@dialogue|airport|Làm thủ tục ở sân bay|Airport check-in|Nhân viên|Hành khách
+A|Good morning. Where are you flying to today?|Chào buổi sáng. Hôm nay bạn bay đi đâu?
+B|To Singapore.|Đi Singapore.
+A|May I see your passport and ticket?|Cho tôi xem hộ chiếu và vé của bạn?
+B|Here they are.|Đây ạ.
+A|Do you have any bags to check in?|Bạn có hành lý ký gửi không?
+B|Yes, just one suitcase.|Có, chỉ một vali.
+A|Please put it here. Would you like a window seat or an aisle seat?|Vui lòng đặt vào đây. Bạn muốn ghế cạnh cửa sổ hay cạnh lối đi?
+B|A window seat, please.|Cho tôi ghế cạnh cửa sổ.
+A|Here is your boarding pass. Boarding starts at nine thirty at gate twelve.|Đây là thẻ lên máy bay. Giờ lên máy bay là chín giờ ba mươi tại cổng mười hai.
+B|Thank you very much.|Cảm ơn bạn rất nhiều.
+
+@dialogue|weekend|Rủ bạn đi chơi cuối tuần|Making weekend plans|Nam|Hoa
+A|Hey Hoa, are you free this weekend?|Này Hoa, cuối tuần này bạn rảnh không?
+B|I think so. Why?|Mình nghĩ là có. Sao vậy?
+A|Do you want to go to the cinema on Saturday?|Thứ Bảy bạn có muốn đi xem phim không?
+B|Sounds great! What movie do you want to see?|Nghe hay đấy! Bạn muốn xem phim gì?
+A|There is a new action movie. People say it's really good.|Có một phim hành động mới. Mọi người bảo hay lắm.
+B|OK. What time should we meet?|Được. Mình gặp nhau lúc mấy giờ?
+A|How about seven in the evening?|Bảy giờ tối thì sao?
+B|Perfect. Let's have dinner before the movie.|Tuyệt. Mình ăn tối trước khi xem phim nhé.
+A|Good idea. I'll pick you up at six.|Ý hay đấy. Mình sẽ đón bạn lúc sáu giờ.
+B|See you then!|Hẹn gặp lúc đó nhé!

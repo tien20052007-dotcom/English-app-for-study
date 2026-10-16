@@ -1,110 +1,393 @@
+/* ── Base ─────────────────────────────────────────────────────────── */
 .root {
     -fx-font-family: "Segoe UI", "Arial", sans-serif;
-    -fx-background-color: #f8fafc;
-}
-
-/* Top bar */
-.title-label {
-    -fx-font-size: 18px;
-    -fx-font-weight: bold;
-    -fx-text-fill: #f1f5f9;
-}
-
-/* Buttons */
-.button {
-    -fx-background-color: #3b82f6;
-    -fx-text-fill: white;
-    -fx-border-radius: 5;
-    -fx-background-radius: 5;
-    -fx-padding: 5 12 5 12;
-    -fx-cursor: hand;
-}
-.button:hover {
-    -fx-background-color: #2563eb;
-}
-.button:disabled {
-    -fx-background-color: #94a3b8;
-    -fx-opacity: 0.7;
-}
-
-.outline-button {
-    -fx-background-color: transparent;
-    -fx-text-fill: #64748b;
-    -fx-border-color: #cbd5e1;
-    -fx-border-radius: 5;
-    -fx-background-radius: 5;
-}
-.outline-button:hover {
+    -fx-font-size: 13px;
     -fx-background-color: #f1f5f9;
 }
 
-/* Text inputs */
-.text-field, .password-field {
-    -fx-background-color: white;
-    -fx-border-color: #e2e8f0;
-    -fx-border-radius: 5;
-    -fx-background-radius: 5;
-    -fx-padding: 5 8 5 8;
+.app-header {
+    -fx-background-color: #1e293b;
+    -fx-padding: 12 18 12 18;
 }
-.text-field:focused, .password-field:focused {
-    -fx-border-color: #3b82f6;
+.title-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f8fafc;
 }
-
-.dark-field {
-    -fx-background-color: #334155;
-    -fx-text-fill: #f1f5f9;
-    -fx-border-color: #475569;
-    -fx-border-radius: 4;
-    -fx-background-radius: 4;
-    -fx-prompt-text-fill: #94a3b8;
+.header-sub {
+    -fx-text-fill: #94a3b8;
 }
 
-/* TextAreas */
-.text-area {
-    -fx-background-color: white;
-    -fx-border-color: #e2e8f0;
-    -fx-border-radius: 5;
+.status-bar {
+    -fx-background-color: #e2e8f0;
+    -fx-padding: 5 12 5 12;
 }
-.text-area .content {
-    -fx-background-color: white;
-    -fx-background-radius: 5;
+.status-bar .label {
+    -fx-text-fill: #475569;
+    -fx-font-size: 12px;
 }
-
-.chat-area {
-    -fx-font-size: 13px;
-}
-.chat-area .content {
-    -fx-background-color: #f8fafc;
+.small-field {
+    -fx-padding: 2 6 2 6;
+    -fx-font-size: 12px;
 }
 
-/* Labels */
+.muted {
+    -fx-text-fill: #64748b;
+}
 .hint-label {
     -fx-text-fill: #94a3b8;
     -fx-font-size: 11px;
     -fx-font-style: italic;
 }
+.section-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+.field-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #475569;
+}
 
-/* API status */
+/* ── Buttons ──────────────────────────────────────────────────────── */
+.button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-padding: 6 14 6 14;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #1d4ed8;
+}
+.button:disabled {
+    -fx-opacity: 0.5;
+}
+.outline-button {
+    -fx-background-color: white;
+    -fx-text-fill: #334155;
+    -fx-border-color: #cbd5e1;
+}
+.outline-button:hover {
+    -fx-background-color: #f1f5f9;
+}
+.small-button {
+    -fx-padding: 3 10 3 10;
+    -fx-font-size: 12px;
+}
+.record-button {
+    -fx-background-color: #dc2626;
+    -fx-font-weight: bold;
+    -fx-padding: 7 18 7 18;
+}
+.record-button:hover {
+    -fx-background-color: #b91c1c;
+}
+.record-button.recording {
+    -fx-background-color: #7f1d1d;
+}
+
+/* Segmented toggle buttons */
+.segmented {
+    -fx-background-color: #e2e8f0;
+    -fx-background-radius: 8;
+    -fx-padding: 3;
+}
+.segment {
+    -fx-background-color: transparent;
+    -fx-text-fill: #475569;
+    -fx-background-radius: 6;
+    -fx-padding: 5 14 5 14;
+    -fx-cursor: hand;
+}
+.segment:selected {
+    -fx-background-color: white;
+    -fx-text-fill: #1d4ed8;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.15), 4, 0, 0, 1);
+}
+
+/* ── Inputs ───────────────────────────────────────────────────────── */
+.text-field, .password-field {
+    -fx-background-color: white;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 6 9 6 9;
+}
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #2563eb;
+}
+.text-area {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 6;
+}
+.text-area .content {
+    -fx-background-color: white;
+}
+.chat-area {
+    -fx-font-size: 14px;
+}
+
+/* ── Tabs ─────────────────────────────────────────────────────────── */
+.tab-pane .tab-header-area {
+    -fx-padding: 6 12 0 12;
+}
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #e2e8f0;
+}
+.tab-pane .tab {
+    -fx-background-color: transparent;
+    -fx-padding: 7 18 7 18;
+    -fx-background-radius: 8 8 0 0;
+}
+.tab-pane .tab .tab-label {
+    -fx-text-fill: #475569;
+    -fx-font-size: 13px;
+}
+.tab-pane .tab:selected {
+    -fx-background-color: #f1f5f9;
+}
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #1d4ed8;
+    -fx-font-weight: bold;
+}
+.tab-pane .tab:selected .focus-indicator {
+    -fx-border-color: transparent;
+}
+
+/* ── Side lists (topics / dialogues) ──────────────────────────────── */
+.side-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #475569;
+}
+.side-list {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 10;
+    -fx-padding: 4;
+}
+.side-list .list-cell {
+    -fx-padding: 9 10 9 10;
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+}
+.side-list .list-cell:hover {
+    -fx-background-color: #f1f5f9;
+}
+.side-list .list-cell:selected {
+    -fx-background-color: #dbeafe;
+}
+.item-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+.item-sub {
+    -fx-font-size: 12px;
+    -fx-text-fill: #64748b;
+}
+.mini-progress {
+    -fx-pref-height: 6;
+}
+.mini-progress .bar {
+    -fx-background-color: #22c55e;
+    -fx-background-insets: 0;
+    -fx-background-radius: 3;
+    -fx-padding: 2;
+}
+.mini-progress .track {
+    -fx-background-color: #e2e8f0;
+    -fx-background-insets: 0;
+    -fx-background-radius: 3;
+}
+
+/* ── Cards ────────────────────────────────────────────────────────── */
+.view-header {
+    -fx-alignment: center-left;
+}
+/* -fx-background must stay an opaque colour: JavaFX derives default text colours from it. */
+.plain-scroll, .plain-scroll > .viewport {
+    -fx-background-color: transparent;
+    -fx-background: #f1f5f9;
+}
+.pane-content {
+    -fx-padding: 0 4 4 0;
+}
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12;
+    -fx-padding: 18;
+}
+.card-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+.card-word {
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+.card-ipa {
+    -fx-font-size: 18px;
+    -fx-text-fill: #2563eb;
+}
+.card-meaning {
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #15803d;
+}
+.card-example {
+    -fx-font-size: 15px;
+    -fx-text-fill: #1e293b;
+}
+.chip {
+    -fx-background-color: #e0e7ff;
+    -fx-text-fill: #3730a3;
+    -fx-background-radius: 10;
+    -fx-padding: 2 9 2 9;
+    -fx-font-size: 12px;
+}
+.position-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #475569;
+    -fx-min-width: 60;
+    -fx-alignment: center;
+}
+
+/* ── Pronunciation panel ──────────────────────────────────────────── */
+.level-bar .bar {
+    -fx-background-color: linear-gradient(to right, #22c55e, #eab308, #ef4444);
+    -fx-background-insets: 0;
+    -fx-background-radius: 4;
+}
+.level-bar .track {
+    -fx-background-color: #e2e8f0;
+    -fx-background-insets: 0;
+    -fx-background-radius: 4;
+}
+.result-box {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 8;
+    -fx-padding: 10 12 10 12;
+}
+.score-label {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-min-width: 90;
+}
+.score-good { -fx-text-fill: #16a34a; }
+.score-ok   { -fx-text-fill: #d97706; }
+.score-bad  { -fx-text-fill: #dc2626; }
+.word-text {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+.word-good { -fx-fill: #16a34a; }
+.word-ok   { -fx-fill: #d97706; }
+.word-bad  { -fx-fill: #dc2626; -fx-underline: true; }
+
+/* ── Quiz ─────────────────────────────────────────────────────────── */
+.quiz-prompt {
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+.quiz-option {
+    -fx-background-color: #f8fafc;
+    -fx-text-fill: #0f172a;
+    -fx-border-color: #cbd5e1;
+    -fx-font-size: 15px;
+    -fx-padding: 14;
+    -fx-alignment: center-left;
+}
+.quiz-option:hover {
+    -fx-background-color: #eff6ff;
+    -fx-border-color: #2563eb;
+}
+.quiz-option:disabled {
+    -fx-opacity: 1;
+}
+.quiz-option.quiz-correct {
+    -fx-background-color: #dcfce7;
+    -fx-border-color: #16a34a;
+}
+.quiz-option.quiz-wrong {
+    -fx-background-color: #fee2e2;
+    -fx-border-color: #dc2626;
+}
+.quiz-feedback {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #334155;
+}
+
+/* ── Dialogue ─────────────────────────────────────────────────────── */
+.lines-box {
+    -fx-padding: 4 8 4 4;
+}
+.bubble {
+    -fx-background-radius: 14;
+    -fx-padding: 10 14 10 14;
+    -fx-border-radius: 14;
+    -fx-border-color: transparent;
+    -fx-border-width: 2;
+}
+.bubble-other {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+}
+.bubble-mine {
+    -fx-background-color: #dbeafe;
+}
+.bubble-active {
+    -fx-border-color: #f59e0b;
+}
+.speaker-label {
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-text-fill: #475569;
+}
+.line-text {
+    -fx-font-size: 15px;
+    -fx-text-fill: #0f172a;
+}
+.line-score {
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 0 6;
+}
+.practice-bar {
+    -fx-padding: 12 16 12 16;
+}
+.turn-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #b45309;
+}
+.target-line {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+/* ── Table ────────────────────────────────────────────────────────── */
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 10;
+}
+
+/* ── AI status ────────────────────────────────────────────────────── */
 .api-connected {
     -fx-text-fill: #16a34a;
     -fx-font-weight: bold;
 }
 .api-disconnected {
     -fx-text-fill: #dc2626;
-}
-
-/* Tabs */
-.tab-pane .tab-header-area .tab-header-background {
-    -fx-background-color: #f1f5f9;
-}
-.tab-pane .tab {
-    -fx-background-color: #e2e8f0;
-    -fx-padding: 5 16 5 16;
-}
-.tab-pane .tab:selected {
-    -fx-background-color: #3b82f6;
-}
-.tab-pane .tab:selected .tab-label {
-    -fx-text-fill: white;
-    -fx-font-weight: bold;
 }

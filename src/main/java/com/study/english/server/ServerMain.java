@@ -10,8 +10,10 @@ import java.io.OutputStream;
 import java.net.BindException;
 import java.net.InetSocketAddress;
 import java.nio.charset.StandardCharsets;
+import java.util.Base64;
 import java.util.HashMap;
 import java.util.Map;
+import java.util.concurrent.Executors;
 
 public class ServerMain {
 
@@ -29,8 +31,13 @@ public class ServerMain {
             try {
                 HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", port), 0);
                 registerContexts(server);
-                server.setExecutor(null);
+                server.setExecutor(Executors.newFixedThreadPool(4, r -> {
+                    Thread t = new Thread(r, "server-worker");
+                    t.setDaemon(true);
+                    return t;
+                }));
                 server.start();
+                SpeechRecognizer.warmUpAsync();
                 System.out.printf("Server khởi động tại http://127.0.0.1:%d/api%n", port);
                 return port;
             } catch (BindException e) {
@@ -43,15 +50,10 @@ public class ServerMain {
 
     private static void registerContexts(HttpServer server) {
         server.createContext("/api/phonetic", new PhoneticHandler());
+        server.createContext("/api/lookup", new LookupHandler());
         server.createContext("/api/check", new CheckHandler());
-        server.createContext("/api/ping", exchange -> {
-            String body = "{\"status\":\"ok\"}";
-            exchange.getResponseHeaders().add("Content-Type", "application/json; charset=UTF-8");
-            exchange.sendResponseHeaders(200, body.getBytes(StandardCharsets.UTF_8).length);
-            try (OutputStream os = exchange.getResponseBody()) {
-                os.write(body.getBytes(StandardCharsets.UTF_8));
-            }
-        });
+        server.createContext("/api/transcribe", new TranscribeHandler());
+        server.createContext("/api/ping", exchange -> sendJson(exchange, 200, "{\"status\":\"ok\"}"));
     }
 
     private static class PhoneticHandler implements HttpHandler {
@@ -61,15 +63,28 @@ public class ServerMain {
                 sendError(exchange, 405, "Phương thức không hợp lệ");
                 return;
             }
-            Map<String, String> query = parseQuery(exchange.getRequestURI().getRawQuery());
-            String text = query.get("text");
+            String text = parseQuery(exchange.getRequestURI().getRawQuery()).get("text");
             if (text == null || text.isBlank()) {
                 sendError(exchange, 400, "Thiếu tham số text");
                 return;
             }
-            String phonetic = PronunciationService.lookUpPhonetic(text);
-            String response = String.format("{\"text\":\"%s\",\"phonetic\":\"%s\"}", escape(text), escape(phonetic));
-            sendJson(exchange, 200, response);
+            String phonetic = LookupService.lookUpPhonetic(text);
+            sendJson(exchange, 200, json("text", text, "phonetic", phonetic));
+        }
+    }
+
+    private static class LookupHandler implements HttpHandler {
+        @Override
+        public void handle(HttpExchange exchange) throws IOException {
+            String text = parseQuery(exchange.getRequestURI().getRawQuery()).get("text");
+            if (text == null || text.isBlank()) {
+                sendError(exchange, 400, "Thiếu tham số text");
+                return;
+            }
+            LookupService.Entry e = LookupService.lookup(text);
+            sendJson(exchange, 200, json("text", e.text(), "phonetic", e.phonetic(), "type", e.type(),
+                    "meaningVi", e.meaningVi(), "definitionEn", e.definitionEn(), "example", e.example(),
+                    "exampleVi", e.exampleVi(), "source", e.source()));
         }
     }
 
@@ -87,11 +102,46 @@ public class ServerMain {
                 sendError(exchange, 400, "Thiếu dữ liệu text hoặc audioBase64");
                 return;
             }
-            PronunciationService.Result result = PronunciationService.check(text, audioBase64);
-            String response = String.format("{\"score\":\"%s\",\"message\":\"%s\"}",
-                    escape(result.score), escape(result.message));
-            sendJson(exchange, 200, response);
+            try {
+                byte[] wav = Base64.getDecoder().decode(audioBase64);
+                PronunciationService.Result r = PronunciationService.check(text, wav);
+                sendJson(exchange, 200, json("score", r.score, "message", r.message,
+                        "heard", r.heard, "words", r.words));
+            } catch (Exception ex) {
+                sendError(exchange, 500, "Không chấm được phát âm: " + ex.getMessage());
+            }
         }
+    }
+
+    private static class TranscribeHandler implements HttpHandler {
+        @Override
+        public void handle(HttpExchange exchange) throws IOException {
+            if (!"POST".equalsIgnoreCase(exchange.getRequestMethod())) {
+                sendError(exchange, 405, "Phương thức không hợp lệ");
+                return;
+            }
+            String audioBase64 = extractJsonField(readAll(exchange.getRequestBody()), "audioBase64");
+            if (audioBase64 == null || audioBase64.isBlank()) {
+                sendError(exchange, 400, "Thiếu audioBase64");
+                return;
+            }
+            try {
+                String text = PronunciationService.transcribe(Base64.getDecoder().decode(audioBase64));
+                sendJson(exchange, 200, json("text", text));
+            } catch (Exception ex) {
+                sendError(exchange, 500, "Không nhận dạng được: " + ex.getMessage());
+            }
+        }
+    }
+
+    private static String json(String... keyValues) {
+        StringBuilder sb = new StringBuilder("{");
+        for (int i = 0; i + 1 < keyValues.length; i += 2) {
+            if (i > 0) sb.append(',');
+            sb.append('"').append(keyValues[i]).append("\":\"")
+              .append(escape(keyValues[i + 1] == null ? "" : keyValues[i + 1])).append('"');
+        }
+        return sb.append('}').toString();
     }
 
     private static void sendJson(HttpExchange exchange, int statusCode, String body) throws IOException {
@@ -104,7 +154,7 @@ public class ServerMain {
     }
 
     private static void sendError(HttpExchange exchange, int statusCode, String message) throws IOException {
-        sendJson(exchange, statusCode, String.format("{\"error\":\"%s\"}", escape(message)));
+        sendJson(exchange, statusCode, json("error", message));
     }
 
     private static String readAll(InputStream input) throws IOException {
@@ -127,13 +177,45 @@ public class ServerMain {
     }
 
     private static String extractJsonField(String json, String key) {
-        String needle = "\"" + key + "\"\s*:\s*\"";
-        java.util.regex.Matcher m = java.util.regex.Pattern.compile(needle + "(.*?)\"").matcher(json);
-        return m.find() ? m.group(1) : null;
+        String regex = "\"" + key + "\"\\s*:\\s*\"((?:\\\\.|[^\"\\\\])*)\"";
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile(regex).matcher(json);
+        return m.find() ? unescape(m.group(1)) : null;
     }
 
-    private static String escape(String value) {
-        return value.replace("\\", "\\\\").replace("\"", "\\\"")
-                    .replace("\n", "\\n").replace("\r", "");
+    static String escape(String value) {
+        StringBuilder sb = new StringBuilder(value.length() + 8);
+        for (char c : value.toCharArray()) {
+            switch (c) {
+                case '\\' -> sb.append("\\\\");
+                case '"' -> sb.append("\\\"");
+                case '\n' -> sb.append("\\n");
+                case '\r' -> { }
+                case '\t' -> sb.append("\\t");
+                default -> sb.append(c);
+            }
+        }
+        return sb.toString();
+    }
+
+    static String unescape(String value) {
+        StringBuilder sb = new StringBuilder(value.length());
+        for (int i = 0; i < value.length(); i++) {
+            char c = value.charAt(i);
+            if (c != '\\' || i + 1 >= value.length()) { sb.append(c); continue; }
+            char n = value.charAt(++i);
+            switch (n) {
+                case 'n' -> sb.append('\n');
+                case 't' -> sb.append('\t');
+                case 'r' -> sb.append('\r');
+                case 'u' -> {
+                    if (i + 4 < value.length()) {
+                        sb.append((char) Integer.parseInt(value.substring(i + 1, i + 5), 16));
+                        i += 4;
+                    }
+                }
+                default -> sb.append(n);
+            }
+        }
+        return sb.toString();
     }
 }
